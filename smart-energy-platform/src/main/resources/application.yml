@@ -1,0 +1,37 @@
+# 服务配置
+server:
+  port: 8080
+
+# 全局项目配置
+project:
+  name: smart-energy-platform
+  version: 1.0.0
+  desc: 智慧能源智能运维管理平台
+
+# JWT 配置（全部可配置！）
+jwt:
+  secret: SMART_ENERGY_PLATFORM_SECRET_KEY_2026
+  expire: 604800000   # 7天
+  header: token
+
+# 权限白名单（不需要登录的接口）
+security:
+  allow-urls:
+    - /user/login
+    - /user/register
+    - /test/**
+
+# 数据库
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/smart_energy?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: Gao200409070313
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

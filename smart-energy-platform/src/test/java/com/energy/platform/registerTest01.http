@@ -1,0 +1,9 @@
+POST http://localhost:8080/user/register
+Content-Type: application/json
+
+{
+    "username": "test01",
+    "password": "123456",
+    "realName": "测试用户",
+    "phone": "13800138000"
+}
